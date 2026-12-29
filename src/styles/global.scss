@@ -1,0 +1,79 @@
+$navy: #102c43;
+$ivory: #faf8f2;
+$sun: #f5cb86;
+
+:root {
+  --navy: #{$navy};
+  --ivory: #{$ivory};
+  --sun: #{$sun};
+  --muted: #465e6e;
+  --line: #d7dad7;
+  --gutter: clamp(1.25rem, 6vw, 6rem);
+  --space: clamp(3.75rem, 8vw, 7.5rem);
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--navy);
+  background: var(--ivory);
+  line-height: 1.55;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body, h1, h2, h3, p, figure, ul, blockquote { margin: 0; }
+a { color: inherit; text-underline-offset: .25em; }
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+button, input { font: inherit; color: inherit; }
+button, summary { cursor: pointer; }
+:focus-visible { outline: 3px solid #337dc5; outline-offset: 4px; }
+::selection { color: var(--navy); background: var(--sun); }
+.wrapper {
+  width: min(100% - 2 * var(--gutter), 80rem);
+  margin-inline: auto;
+}
+.section { padding-block: var(--space); }
+.skip {
+  position: absolute;
+  z-index: 5;
+  top: 1rem;
+  left: 1rem;
+  padding: .8rem 1rem;
+  background: white;
+  &:not(:focus) { transform: translateY(-200%); }
+}
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -.042em;
+  text-wrap: balance;
+}
+h1 { font-size: clamp(2.6rem, 5.6vw, 5.6rem); }
+h2 { font-size: clamp(2.15rem, 4vw, 4.25rem); }
+h3 { font-size: clamp(1.6rem, 2.4vw, 2.3rem); }
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  font-size: .75rem;
+  letter-spacing: .13em;
+  font-weight: 650;
+  text-transform: uppercase;
+  margin-bottom: 1.2rem;
+  &::before { content: ""; height: 2px; width: 2rem; background: #d49739; }
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .85em;
+  min-height: 3rem;
+  padding: .85rem 1.4rem;
+  border-radius: 2rem;
+  text-decoration: none;
+  background: var(--navy);
+  color: white;
+  font-weight: 600;
+  font-size: .95rem;
+  &:hover { background: #234962; }
+  &.light { background: var(--sun); color: var(--navy); }
+  &.light:hover { background: #ffdda6; }
+}
