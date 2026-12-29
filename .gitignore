@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.astro/
+.local-git/
+.npm-cache/
+.preview/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+
+# Keep unused original client media local. Track only the site assets.
+material/*
+!material/logo.jpg
+!material/carpet and a nice room.jpeg
+!material/cadeira_limpa.jpg
+!material/cadeira_suja.jpg
+!material/a clean couch.jpg
+!material/waterproof proof.jpg
